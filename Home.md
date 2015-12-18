@@ -1,2 +1,2 @@
 Welcome to the puredata wiki!
-test[test](/javascript:alert(3))
+test[test](<!---->javascript:alert(3))
